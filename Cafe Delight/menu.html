@@ -1,0 +1,174 @@
+
+<html>
+<head>
+  <title>Café Delight Menu</title>
+  <style>
+    /* Global Styles */
+    body {
+      font-family: 'Open Sans', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: white;
+      color: #4d2e1a;
+    }
+
+    /* Header Section */
+    .header {
+      background: rgba(79, 45, 24, 0.85);
+      padding: 40px 20px;
+    }
+    
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    
+    .header h1 {
+      font: 3.5em 'Playfair Display', serif;
+      color: #fff;
+      margin: 0;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+    
+    .header h1 span {
+      font-size: 0.4em;
+      display: block;
+      margin-top: 15px;
+    }
+    
+    /* Navigation Bar */
+    .nav-bar {
+      display: flex;
+      gap: 25px;
+      margin-top: 20px;
+    }
+    
+    .nav-bar a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 15px;
+      transition: all 0.3s ease;
+    }
+    
+    .nav-bar a:hover {
+      background: rgba(0, 0, 0, 0.05);
+    }
+
+    /* Menu Fieldset */
+    fieldset.menu-fieldset {
+      border: 2px solid #dfe6e9;
+      border-radius: 10px;
+      width: 90%;
+      margin: 40px auto;
+      background: #fff9f0;
+      padding: 20px;
+    }
+
+    legend.menu-legend {
+      font-family: 'Playfair Display', serif;
+      color: #6f4e37;
+      font-size: 2.5em;
+      padding: 0 20px;
+      text-align: center;
+      width: auto;
+      margin: 0 auto;
+    }
+
+    /* Menu Table */
+    .menu-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    
+    .menu-table td {
+      vertical-align: top;
+      padding: 20px;
+      width: 33%;
+    }
+    
+    .menu-section-title {
+      color: #6f4e37;
+      border-bottom: 2px solid #6f4e37;
+      padding-bottom: 10px;
+      margin: 0 0 10px 0;
+      font-family: 'Playfair Display', serif;
+    }
+    
+    .menu-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    
+    .menu-list li {
+      padding: 8px 0;
+      font-size: 1.1em;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-container">
+      <h1>
+        ☕ Café Delight
+        <span>Since 2023</span>
+      </h1>
+      <nav class="nav-bar">
+        <a href="cafe.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="visit.html">Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Menu Section -->
+  <fieldset class="menu-fieldset">
+    <legend class="menu-legend">Our Menu</legend>
+    <table class="menu-table">
+      <tr>
+        <td>
+          <h3 class="menu-section-title">Coffee Classics</h3>
+          <ul class="menu-list">
+            <li>☕ Espresso Con Panna - Rs 300</li>
+            <li>☕ Vienna Mocha - Rs 400</li>
+            <li>☕ Caramel Macchiato - Rs 500</li>
+            <li>☕ Cold Brew Float - Rs 550</li>
+            <li>☕ Cappuccino - Rs 350</li>
+            <li>☕ Americano - Rs 250</li>
+          </ul>
+        </td>
+        <td>
+          <h3 class="menu-section-title">Fresh Baked Goods</h3>
+          <ul class="menu-list">
+            <li>🥐 Almond Croissant - Rs 325</li>
+            <li>🍪 Double Chocolate Cookie - Rs 275</li>
+            <li>🥧 Seasonal Fruit Tart - Rs 400</li>
+            <li>🍞 Banana Nut Bread - Rs 350</li>
+            <li>🧁 Blueberry Muffin - Rs 300</li>
+            <li>🥮 Cheese Danish - Rs 350</li>
+          </ul>
+        </td>
+        <td>
+          <h3 class="menu-section-title">Specialty Drinks</h3>
+          <ul class="menu-list">
+            <li>🍵 Matcha Latte - Rs 475</li>
+            <li>❄️ Iced Spanish Latte - Rs 525</li>
+            <li>🍫 Hot Chocolate Supreme - Rs 450</li>
+            <li>🍯 Honey Lavender Latte - Rs 500</li>
+            <li>🍵 Vanilla Chai Latte - Rs 400</li>
+            <li>🍓 Strawberry Smoothie - Rs 450</li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+  </fieldset>
+</body>
+</html>
